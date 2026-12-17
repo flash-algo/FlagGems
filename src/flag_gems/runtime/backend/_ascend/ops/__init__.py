@@ -310,6 +310,7 @@ from .index_put import index_put, index_put_
 from .index_reduce import index_reduce, index_reduce_, index_reduce_out
 from .index_select import index_select
 from .index_select_backward import index_select_backward
+from .indices_copy_out import indices_copy_out
 from .inner import inner
 from .int_mm import int_mm, int_mm_out
 from .inverse import inverse
@@ -886,6 +887,7 @@ __all__ = [
     "index_reduce_out",
     "index_select",
     "index_select_backward",
+    "indices_copy_out",
     "inner",
     "int_mm",
     "int_mm_out",
